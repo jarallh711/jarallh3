@@ -1,0 +1,25 @@
+{
+  "modified_classes": [
+    {
+      "path": "smali_classes5/com/retq/solitairebot/vision/CardVision.smali",
+      "before_sha256": "29df454082ea786af8db1fc26484f5c64140c42b8b44f7720f6e25c4e1af81f4",
+      "after_sha256": "9f648355c604e0bfe0a51644a69c2761385794ae33a7012d996e0d3c58cb3221"
+    },
+    {
+      "path": "smali_classes5/com/retq/solitairebot/vision/GlyphTemplates.smali",
+      "before_sha256": "95eebaf1f6e8f6c84bf163d3af944ee2ef20f9b22d829c958a57b85aff91db4e",
+      "after_sha256": "0257374777cfeed63b6cc17171e30173e0942ece433db3364f60d40daed0d2fe"
+    },
+    {
+      "path": "smali_classes5/com/retq/solitairebot/vision/BundledCardRecognizer.smali",
+      "before_sha256": "b6564b1013fc1c5c918050484d44c0fb6c3699746776e3860c59412be5d3bb71",
+      "after_sha256": "eacea80684a15882faa77b24aec9aab4368e8d0fd81e94868056aee8dc4ced12"
+    },
+    {
+      "path": "smali_classes6/com/retq/solitairebot/control/RoundDiagnostics.smali",
+      "before_sha256": "3ea4890bdd8f645f3ecaa50aaac5717ae627e85c48fe993d53a9483fdb3d63c1",
+      "after_sha256": "ba4f0e8adfec6fec6c396fffde5d07ff48f102cbe3516897083194aadf68bef5"
+    }
+  ],
+  "note": "SHA-256 before/after values were measured against the locally inspected recovered APK source. The recovered-source tree and original APK are intentionally not included in this GitHub upload package."
+}

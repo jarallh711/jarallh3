@@ -1,0 +1,51 @@
+{
+  "fixture": "column_fixture.png",
+  "annotation_type": "manual approximate pixel annotations, verify exact bounds before recognition benchmark",
+  "source_version": "0.8.10",
+  "card_height_px": 140,
+  "cards": [
+    {
+      "rank": "K",
+      "suit": "D",
+      "top_y_px": 9
+    },
+    {
+      "rank": "Q",
+      "suit": "S",
+      "top_y_px": 41
+    },
+    {
+      "rank": "J",
+      "suit": "H",
+      "top_y_px": 74
+    },
+    {
+      "rank": "10",
+      "suit": "S",
+      "top_y_px": 106
+    },
+    {
+      "rank": "9",
+      "suit": "H",
+      "top_y_px": 139
+    },
+    {
+      "rank": "8",
+      "suit": "C",
+      "top_y_px": 171
+    },
+    {
+      "rank": "7",
+      "suit": "D",
+      "top_y_px": 203
+    },
+    {
+      "rank": "6",
+      "suit": "S",
+      "top_y_px": 235
+    }
+  ],
+  "existing_corner_bottom_fraction": 0.28,
+  "crop_safety_margin_px": 2,
+  "scope": "offline geometry regression only; no live gameplay or automated interaction"
+}

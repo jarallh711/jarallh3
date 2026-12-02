@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">SolHelper</string>
+    <string name="a11y_description">يُستخدم فقط لتنفيذ النقرة التي توافق عليها يدويًا داخل لعبة سوليتير.</string>
+</resources>

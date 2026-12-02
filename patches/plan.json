@@ -1,0 +1,30 @@
+{
+  "CardVision": {
+    "replace": {
+      "recognizeAt(Landroid/graphics/Bitmap;IIIII)Lcom/retq/solitairebot/vision/CardPosition;": "CardVision.recognizeAt.smali"
+    },
+    "append": []
+  },
+  "GlyphTemplates": {
+    "replace": {},
+    "append": [
+      "GlyphTemplates.recognizeAutomaticExposed.smali"
+    ]
+  },
+  "BundledCardRecognizer": {
+    "replace": {},
+    "append": [
+      "BundledCardRecognizer.recognizeExposed.smali"
+    ]
+  },
+  "RoundDiagnostics": {
+    "replace": {
+      "reset(Ljava/lang/String;)V": "RoundDiagnostics.reset.smali",
+      "report(Ljava/lang/String;)Ljava/lang/String;": "RoundDiagnostics.reportCurrent.smali"
+    },
+    "append": [
+      "RoundDiagnostics.report.smali"
+    ],
+    "field": ".field private static previousRoundReport:Ljava/lang/String;"
+  }
+}

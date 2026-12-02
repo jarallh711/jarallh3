@@ -1,0 +1,34 @@
+{
+  "tableau": [
+    [
+      {
+        "rank": "8",
+        "suit": "clubs"
+      },
+      {
+        "rank": "7",
+        "suit": "hearts"
+      }
+    ],
+    [
+      {
+        "rank": "8",
+        "suit": "spades"
+      }
+    ],
+    [],
+    [],
+    [],
+    [],
+    []
+  ],
+  "foundations": {
+    "clubs": [],
+    "diamonds": [],
+    "hearts": [],
+    "spades": []
+  },
+  "stock": [],
+  "waste": [],
+  "draw_count": 1
+}

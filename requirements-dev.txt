@@ -1,0 +1,2 @@
+-r requirements-vision.txt
+Pillow>=10.0   # only for scripts/make_icon.py

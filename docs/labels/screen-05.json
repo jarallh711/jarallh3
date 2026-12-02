@@ -1,0 +1,44 @@
+{
+ "tableau": [
+  [
+   "3♥"
+  ],
+  [
+   "5♠"
+  ],
+  [
+   "2♦"
+  ],
+  [
+   "A♠"
+  ],
+  [
+   "3♦"
+  ],
+  [
+   "8♥"
+  ],
+  [
+   "5♥"
+  ]
+ ],
+ "face_down": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "foundations": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "waste": [],
+ "stock_present": true,
+ "draw_count": 3,
+ "note": "Fresh deal; manually read. Held out from template training."
+}

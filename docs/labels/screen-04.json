@@ -1,0 +1,66 @@
+{
+ "tableau": [
+  [
+   "K♦",
+   "Q♠",
+   "J♥",
+   "10♠",
+   "9♥",
+   "8♣",
+   "7♦",
+   "6♠"
+  ],
+  [
+   "7♥",
+   "6♣",
+   "5♥",
+   "4♣",
+   "3♦"
+  ],
+  [
+   "K♥",
+   "Q♣"
+  ],
+  [
+   "J♠",
+   "10♥",
+   "9♣"
+  ],
+  [
+   "9♠",
+   "8♦",
+   "7♣",
+   "6♦",
+   "5♣",
+   "4♥",
+   "3♠"
+  ],
+  [
+   "7♠"
+  ],
+  []
+ ],
+ "face_down": [
+  0,
+  0,
+  0,
+  1,
+  4,
+  4,
+  0
+ ],
+ "foundations": [
+  "2♣",
+  "A♠",
+  "3♥",
+  "A♦"
+ ],
+ "waste": [
+  "K♠",
+  "9♦",
+  "J♣"
+ ],
+ "stock_present": false,
+ "draw_count": 3,
+ "note": "Manually read by a human from the screenshot; used for template building and accuracy tests."
+}
